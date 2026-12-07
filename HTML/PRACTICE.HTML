@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MERCEDES COMPANY</title>
+</head>
+<body>
+     <form>
+        <h1> MERCEDES APPOINTMENT JOINING</h1>
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required>
+        <label for="age">Age:</label>
+        <input type="number" id="age" name="age" required>
+
+
+        <p>Gender:</p>
+        <input type="radio" id="male" name="gender" value="male" required>
+        <label for="male">Male</label>
+        <input type="radio" id="female" name="gender" value="female" required>
+        <label for="female">Female</label>
+         
+        <p>Adhar number:</p>
+        <input type="text" id="adhar" name="adhar" required>
+
+        <p>WHAT'S YOUR DEGREE?</p>
+        <input type="checkbox" id="btech" name="degree" value="btech">
+        <label for="btech">BTECH</label>
+        <select name="degree" id="degree">
+            <option value="btech">BTECH</option>
+            <option value="mtech">MTECH</option>
+            <option value="mba">MBA</option>
+            <option value="bca">BCA</option>
+        </select>
+
+        <p>WHAT'S YOUR SALARY EXPECTED?</p>
+        <input type="number" id="salary" name="salary" placeholder=ex:50000>
+
+        <br><br>
+        <input type="submit" value="Submit">
+
+
+        <label type="file" for="file">Upload your photo:</label>
+        
+        <input type="file" id="file" name="file" accept="image/*">
+         
+     </form>  
+</body>
+</html>
