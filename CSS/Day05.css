@@ -1,0 +1,40 @@
+* {
+    font-family: arial;
+}
+
+h1 {
+    color: blue;
+}
+
+p{
+    color: purple;
+}
+
+.yellow {
+    color: yellow;
+}
+
+.red-bg {
+    background-color: red;
+    color: white;
+}
+
+#main-heading {
+    color: green;
+}
+
+#second-heading {
+    color: red;
+}
+
+.yellow {
+    color: orange;
+}
+
+p{
+    color: pink !important;
+}
+
+body {
+    background-color: aqua;
+}
