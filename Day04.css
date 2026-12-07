@@ -1,0 +1,37 @@
+@import url('https://fonts.googlepis.com/css2family=Baloo+bhai+2&displat=swap');
+
+h1{
+    font-family: 'baloo bhai 2' , sans-sirf;
+    font-size: 40px;
+    font-weight: bold;
+    text-align: center;
+    text-transform: uppercase;
+    text-decoration: underline;
+    text-decoration-color: aqua;
+    text-decoration-style: wavy;
+    text-decoration-thickness: 3px;
+}
+
+.para1{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    font-style: italic;
+    line-height: 1.8;
+    letter-spacing: 1px;
+    word-spacing: 3px;
+    text-indent: 40px;
+    color: #ff0000; 
+}
+
+.para2{
+    background-color: lightyellow;
+    color: rgb(10 , 50 , 200);
+    width: 200px;
+    border: 2px solid black;
+    text-overflow: ellipsis;
+    overflow: hidden;
+}
+
+.Day4index.html{
+    background-color: blueviolet;
+}
