@@ -1,0 +1,80 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background: #29b491;
+}
+
+.main-heading {
+    text-align: center;
+    font-size: 38px;
+    color: #1e1b4b;
+    text-shadow: 2px 2px 5px grey;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    text-align: center;
+    font-weight: bold;
+    color: #6366f1;
+    margin-top: 0;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.card {
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 300px;
+    padding: 20px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 20px rgba(0, 0, 0, 0.2);
+}
+
+.card h2 {
+    margin-top: 0;
+}
+
+.tag {
+    background: #e0e7ff;
+    color: #4338ca;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.card1 {
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.card2 {
+    outline: 3px solid #22c55e;
+    outline-offset: 0px;
+}
+
+.card3 {
+    outline: 3px dashed #f59e0b;
+    outline-offset: 0px;
+}
+
+.shadow-text {
+     text-align: center;
+    margin-top: 15px;
+    font-size: 32px;
+    font-weight: bold;
+    color: #db2777;
+    text-shadow: 3px 3px 0px #fbcfe8;
+}

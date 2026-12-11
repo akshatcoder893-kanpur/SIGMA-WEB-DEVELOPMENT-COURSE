@@ -1,0 +1,59 @@
+html {
+    font-size: 16px;
+}
+
+body {
+    font-family: Arial;
+    padding: 20px;
+}
+
+.box {
+    margin: 15px 0px;
+    padding: 15px;
+    color: whitesmoke;
+    border-radius: 8px;
+}
+
+.px-box {
+    width: 200px;
+    background-color: red;
+}
+
+.parent {
+    background-color: lightyellow;
+    padding: 15px;
+    border: 2px solid black;
+    width: 500px;
+}
+
+.percentage-box {
+    width: 50%;
+    background-color: green;
+}
+
+.em-parent {
+    font-size: 20px;
+    background-color: lightblue;
+    padding: 15px;
+    margin-top: 15px;
+}
+
+.em-text {
+    font-size: 2em;
+    background-color: papayawhip;
+}
+
+.rem-text {
+    font-size: 2rem;
+    background-color: lightcoral;
+}
+
+.vh-box {
+    height: 50vh;
+    width: 80vw;
+    background-color: purple;
+    color:aliceblue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

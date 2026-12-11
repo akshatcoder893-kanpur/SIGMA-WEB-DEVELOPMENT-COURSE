@@ -1,0 +1,46 @@
+body {
+    background: #3b6fbd;
+    font-family: Arial;
+    padding: 20px;
+}
+
+.box1 {
+    width: 200px;
+    height: 200px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    margin: 20px auto;
+    text-align: center;
+    line-height: 200px;
+    font-size: 20px;
+    color: #1104cc;}
+
+.box2 {
+    width: 200px;
+    height: 200px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    margin: 20px auto;
+    text-align: center;
+    line-height: 200px;
+    font-size: 20px;
+    color: #cc0440;
+}
+
+.my-span {
+    display: block;
+    text-align: center;
+    font-size: 20px;
+    color: #fff;
+    margin-top: 20px;
+}
+
+.my-span2 {
+    display: block;
+    text-align: center;
+    font-size: 20px;
+    color: #fff;
+    margin-top: 20px;
+}
